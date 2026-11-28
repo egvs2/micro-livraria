@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+service CouponService {
+    rpc GetDiscount(CouponPayload) returns (CouponResponse) {}
+}
+
+message CouponPayload {
+    string code = 1;
+}
+
+message CouponResponse {
+    string code = 1;
+    float discount = 2;
+    bool valid = 3;
+}
