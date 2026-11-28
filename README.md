@@ -1,5 +1,18 @@
 # Micro-Livraria: Exemplo Prático de Microsserviços
 
+> **Nota sobre este fork:** As alterações implementadas neste repositório atendem a uma demanda de trabalho da disciplina de **Análise e Projeto de Sistemas de Informação**, consistindo na criação de um novo microsserviço gRPC para aplicação de cupons de desconto (`CouponService`).
+>
+> **Cupons disponíveis para teste:**
+> - `DESC10` — 10% de desconto
+> - `DESC20` — 20% de desconto
+> - `BLACK50` — 50% de desconto
+
+---
+
+Este repositório contem um exemplo simples de uma livraria virtual construída usando uma **arquitetura de microsserviços**.
+
+# Micro-Livraria: Exemplo Prático de Microsserviços
+
 Este repositório contem um exemplo simples de uma livraria virtual construída usando uma **arquitetura de microsserviços**.
 
 O exemplo foi projetado para ser usado em uma **aula prática sobre microsserviços**, que pode, por exemplo, ser realizada após o estudo do [Capítulo 7](https://engsoftmoderna.info/cap7.html) do livro [Engenharia de Software Moderna](https://engsoftmoderna.info).
